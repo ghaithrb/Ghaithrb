@@ -298,10 +298,13 @@ Simulated network with a DHCP server, launched DHCP Starvation attacks and analy
 
 ---
 
-## 🏆 Achievements &amp; Trophies
+## 🏆 Achievements & Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ghaithrb&amp;theme=onestar&amp;no-frame=true&amp;margin-w=15&amp;row=1" />
+   <a href="https://github.com/users/ghaithrb/achievements/quickdraw">
+  <a href="https://github.com/users/ghaithrb/achievements/pull-shark">
+    <img src="https://github-profile-trophy.vercel.app/?username=ghaithrb&theme=onestar&no-frame=true&margin-w=15&row=1" alt="GitHub Profile Trophies" />
+  </a>
 </div>
 
 ---
