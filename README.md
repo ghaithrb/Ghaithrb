@@ -308,13 +308,13 @@ Interactive hacker-terminal game built in vanilla JavaScript.
 
 <img src="https://ghchart.rshah.org/9A4DFF/ghaithrb" alt="Contribution chart" width="90%" />
 
-<!-- Optional animated snake: add .github/workflows/snake.yml, run it once, then uncomment.
+
 <br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghaithrb/ghaithrb/output/github-contribution-grid-snake-dark.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/ghaithrb/ghaithrb/output/github-contribution-grid-snake.svg" />
 </picture>
--->
+
 
 </div>
 
